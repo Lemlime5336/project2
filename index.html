@@ -1,0 +1,41 @@
+<!--the main file of the applications-->
+<!--defines the meaning and structure of the web page-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!--the link elements are for importing specific fonts from Google Fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com"/>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=EG+Garamond:wght@400;500;600;700&family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+        <!--links to local styles via the style.css file-->
+        <link rel="stylesheet" href="./style.css" />
+        <!--the name of the app-->
+        <title>Pomodoro App</title>
+    </head>
+    <body>
+        <!--div element with an app container class-->
+        <div class="app-container">
+            <h1>Pomodoro</h1>
+            <!--a div element that reads press start to begin-->
+            <div class="app-message">press Start to begin</div>
+            <!--a div element with an app circle class made of: 
+                1. a circle shape for the timer with 2 semi-circles
+                2. the app counter box with elements for minutes and seconds starting at 25 mins-->
+            <div class="app-circle">
+                <div class="circle-shape">
+                    <div class="semi-circle right-side circle-mask"></div>
+                    <div class="semi-circle right-side circle"></div>
+                    <div class="semi-circle left-side circle-mask"></div>
+                    <div class="semi-circle left-side circle"></div>
+                </div>
+                <div class="app-counter-box">
+                    <p><span class="minutes">25</span>:<span class="seconds">00</span></p>
+                </div>
+                <!--button to start the timer-->
+                <button class="btn-start">start</button>               
+            </div>
+        </div>
+    </body>
+    <!--cript element with src attributed to the pomodoro app's .js file-->
+    <script src=" ./pomodoro.js"></script>
+</html>
