@@ -1,1 +1,129 @@
 /*to style the app and make it look nice*/
+/* utilized through class names assigned to the HTML elements
+they use the structure:
+.class-name{
+    styles go here
+}
+*/
+
+/* high level styling- to ste the font and bg of the app*/
+html{
+    font-family: "Fira Sans", sans-serif;
+    font-size: 20px;
+    letter-spacing: 0.8px;
+    min-height: 100vh;
+    color: #d8e9ef;
+    background-image: linear-gradient(-20deg, #025159 0%, #733b36 100%);
+    background-size: cover;
+}
+
+
+/*styling for app headings and overall app container
+margin and padding and for spacing between elements*/
+h1 {
+  margin: 0 auto 10px auto;
+  color: #d8e9ef;
+}
+
+p {
+  margin: 0;
+}
+
+.app-message {
+  height: 20px;
+  margin: 10px auto 20px auto;
+}
+
+.app-container {
+  width: 250px;
+  height: 420px;
+  margin: 40px auto;
+  text-align: center;
+  border-radius: 5px;
+  padding: 20px;
+}
+
+
+/*styling the app circle, where remaining time and start button is
+made of 2 semi-circles for the left and right sides
+the circle shape is to set so rendered circle cannot be clicked*/
+.app-circle {
+  position: relative;
+  margin: 0 auto;
+  width: 200px;
+  height: 200px;
+}
+
+.circle-shape {
+  pointer-events: none;
+}
+
+
+/*styling the semi-circle and sides*/
+.semi-circle {
+  position: absolute;
+  width: 100px;
+  height: 200px;
+  box-sizing: border-box;
+  border: solid 6px;
+}
+
+.left-side {
+  top: 0;
+  left: 0;
+  transform-origin: right center;
+  transform: rotate(0deg);
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  border-right: none;
+  z-index: 1;
+}
+
+.right-side {
+  top: 0;
+  left: 100px;
+  transform-origin: left center;
+  transform: rotate(0deg);
+  border-top-right-radius: 100px;
+  border-bottom-right-radius: 100px;
+  border-left: none;
+}
+
+
+/* set the border color for 
+the outline of the circle for the timer*/
+.circle {
+  border-color: #bf5239;
+}
+
+.circle-mask {
+  border-color: #e85a71;
+}
+
+
+/*stle the app counter box with a previously imported font*/
+.app-counter-box{
+    font-family: "Droid Sans Mono", monospace;
+    font-size: 250%;
+    position: relative;
+    top: 50px;
+    color: #d8e9ef;
+}
+
+
+/* styling the button for hovering and selected states*/
+button{
+    position: relative;
+    top: 50px;
+    font-size: 80%;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    background: none;
+    outline: none;
+    color: #d8e9ef;
+}
+
+button:hover{
+    color: #90c0d1;
+}
